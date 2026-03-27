@@ -94,3 +94,4 @@ class ContactProvider extends ChangeNotifier {
     super.dispose();
   }
 }
+
